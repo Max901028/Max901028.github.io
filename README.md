@@ -2,16 +2,16 @@
 
 **Intern candidate · MBA, International Business, National Chengchi University (NCCU)**
 
-[Resume (PDF)](docs/Max_Tai_Resume.pdf) · [Certificates](#certifications) · [Portfolio files](#portfolio-files) · [Tableau dashboard](https://public.tableau.com/app/profile/max.tai/viz/superstoreSalesDashboard_17975045429360/Dashboard3) · [Credly](https://www.credly.com/users/ti-sheng-tai)
+[Resume (PDF)](https://max901028.github.io/docs/Max_Tai_Resume.pdf) · [Certificates](#certifications) · [Portfolio files](#portfolio-files) · [Tableau dashboard](https://public.tableau.com/app/profile/max.tai/viz/superstoreSalesDashboard_17975045429360/Dashboard3) · [Credly](https://www.credly.com/users/ti-sheng-tai)
 
 ---
 
 ## Resume
 
-[Download PDF](docs/Max_Tai_Resume.pdf)
+[Download PDF](https://max901028.github.io/docs/Max_Tai_Resume.pdf)
 
-[![Resume page 1](images/resume-1.png)](docs/Max_Tai_Resume.pdf)
-[![Resume page 2](images/resume-2.png)](docs/Max_Tai_Resume.pdf)
+[![Resume page 1](images/resume-1.png)](https://max901028.github.io/docs/Max_Tai_Resume.pdf)
+[![Resume page 2](images/resume-2.png)](https://max901028.github.io/docs/Max_Tai_Resume.pdf)
 
 ---
 
@@ -45,10 +45,10 @@ Certificates show my legal name, Ti-Sheng Tai. ID numbers and birth dates are ma
 
 # ML Cross-sectional Return on US Equity Market
 
-- [Paper (PDF)](docs/ml-return-prediction.pdf) · [Data & code](https://drive.google.com/file/d/12b9UTZDRJWoH7vBAbuS-1Y9S_RAKicet/view?usp=sharing)
+- [Paper (PDF)](https://max901028.github.io/docs/ml-return-prediction.pdf) · [Data & code](https://drive.google.com/file/d/12b9UTZDRJWoH7vBAbuS-1Y9S_RAKicet/view?usp=sharing)
 
-[![Quartile portfolio cumulative wealth](images/ml-quartile-wealth.png)](docs/ml-return-prediction.pdf)
-[![Long-short portfolio cumulative wealth](images/ml-longshort-wealth.png)](docs/ml-return-prediction.pdf)
+[![Quartile portfolio cumulative wealth](images/ml-quartile-wealth.png)](https://max901028.github.io/docs/ml-return-prediction.pdf)
+[![Long-short portfolio cumulative wealth](images/ml-longshort-wealth.png)](https://max901028.github.io/docs/ml-return-prediction.pdf)
 
 ⌞ Replicated Gu, Kelly & Xiu (2020) with 139 features, monthly data 1995–2024, 179 out-of-sample months  
 ⌞ Elastic Net: OOS R² 0.90%, long-short return 0.50% a month (t = 2.20)  
@@ -57,20 +57,20 @@ Certificates show my legal name, Ti-Sheng Tai. ID numbers and birth dates are ma
 
 # Seminar on Virtual Asset Protection Law
 
-- [Paper (PDF, in Chinese)](docs/cbdc-seminar.pdf)
+- [Paper (PDF, in Chinese)](https://max901028.github.io/docs/cbdc-seminar.pdf)
 
-[![CBDC seminar paper](images/cbdc-paper.jpg)](docs/cbdc-seminar.pdf)
+[![CBDC seminar paper](images/cbdc-paper.jpg)](https://max901028.github.io/docs/cbdc-seminar.pdf)
 
 ⌞ Legal definitions of money, virtual assets and CBDC under Taiwan law; stablecoins (incl. the US GENIUS Act) and deposit tokens  
 ⌞ BIS design framework, privacy and bank-disintermediation risks of retail CBDC, and Taiwan's wallet design and wholesale CBDC trials  
 
 # Laurel Nutrition Lab Marketing Plan
 
-- [Marketing plan (PDF, in Chinese)](docs/laurel-nutrition-lab-plan.pdf)
+- [Marketing plan (PDF, in Chinese)](https://max901028.github.io/docs/laurel-nutrition-lab-plan.pdf)
 
-[![Plan cover](images/laurel-cover.jpg)](docs/laurel-nutrition-lab-plan.pdf)
-[![4-step campaign](images/laurel-campaign.jpg)](docs/laurel-nutrition-lab-plan.pdf)
-[![Personality quiz mock-up](images/laurel-quiz.jpg)](docs/laurel-nutrition-lab-plan.pdf)
+[![Plan cover](images/laurel-cover.jpg)](https://max901028.github.io/docs/laurel-nutrition-lab-plan.pdf)
+[![4-step campaign](images/laurel-campaign.jpg)](https://max901028.github.io/docs/laurel-nutrition-lab-plan.pdf)
+[![Personality quiz mock-up](images/laurel-quiz.jpg)](https://max901028.github.io/docs/laurel-nutrition-lab-plan.pdf)
 
 ⌞ Problem: Google Trends showed people know Laurel but not its sub-brand Laurel Nutrition Lab  
 ⌞ Target: single urban office workers aged 25–34, chosen from ready-to-eat market data  
