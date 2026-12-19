@@ -38,10 +38,15 @@ Certificates show my legal name, Ti-Sheng Tai. ID numbers and birth dates are ma
 - [Superstore Sales Dashboard (Tableau)](https://public.tableau.com/app/profile/max.tai/viz/superstoreSalesDashboard_17975045429360/Dashboard3)
 - [Python data cleaning notebook](projects/superstore/01_data_cleaning.ipynb) · [Group report slides](https://canva.link/g6nk3jp64wzp56z)
 
-⌞ Cleaned Superstore orders (2011–2014) in Python: fixed text-typed sales and day-first dates, removed duplicates, checked impossible values  
-⌞ Built shared columns for Python and Tableau: gross sales before discount, discount amount, margin, shipping intensity, discount bands  
-⌞ Extends our group report's findings: gross margin about 11.6%, nearly a quarter of orders lose money, Tables margin about −8.4%  
-⌞ Tableau what-if analysis: how much more profit a cap on discounts would bring  
+[![Tableau dashboard: where do discounts erode profit?](images/superstore-dashboard.png)](https://public.tableau.com/app/profile/max.tai/viz/superstoreSalesDashboard_17975045429360/Dashboard3)
+
+[![Time structure: sales trend and monthly margin heatmap](images/superstore-time-structure.jpg)](https://canva.link/g6nk3jp64wzp56z)
+
+⌞ Cleaned 51,290 order lines (Superstore, 2011–2014) in Python: fixed text-typed sales and day-first dates, removed duplicates, checked impossible values  
+⌞ Found where profit leaks: $12.6M sales but only an 11.6% margin, with 24.5% of order lines losing money  
+⌞ Margins turn negative once discounts exceed 20%, which covers 22% of order lines; Tables loses money in 4 of 7 markets ($71K combined)  
+⌞ Built a what-if discount cap in Tableau: capping discounts at 20% lifts profit from $1.47M to $2.50M (+$1.03M, upper bound assuming volume and costs stay the same)  
+⌞ Sales grow every year with a Q4 peak, while monthly margin stays volatile, pointing to pricing and discounting rather than demand  
 
 # ML Cross-sectional Return on US Equity Market
 
