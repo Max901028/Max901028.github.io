@@ -12,7 +12,6 @@
 
 [![Resume page 1](images/resume-1.png)](docs/Max_Tai_Resume.pdf)
 [![Resume page 2](images/resume-2.png)](docs/Max_Tai_Resume.pdf)
-[![Resume page 3](images/resume-3.png)](docs/Max_Tai_Resume.pdf)
 
 ---
 
@@ -75,13 +74,4 @@ Certificates show my legal name, Ti-Sheng Tai. ID numbers and birth dates are ma
 
 ⌞ Problem: Google Trends showed people know Laurel but not its sub-brand Laurel Nutrition Lab  
 ⌞ Target: single urban office workers aged 25–34, chosen from ready-to-eat market data  
-⌞ Campaign: online personality quiz → YouTuber one-week challenge with Laurel dietitians → pop-up store → AI nutrition assistant on LINE × Garmin  
-
-# Reddit Sentiment Classification (NTHU Data Mining)
-
-- [Notebook (PDF)](docs/data-mining-sentiment.pdf)
-
-[![Text preprocessing](images/dm-preprocess.jpg)](docs/data-mining-sentiment.pdf)
-[![Model training](images/dm-training.jpg)](docs/data-mining-sentiment.pdf)
-
-⌞ Text preprocessing (lower-casing, URL and user masking, emoji tokens) and an FNN model for 6 emotion classes  
+⌞ Campaign: online personality quiz → YouTuber one-week challenge with Laurel dietitians → pop-up store → AI nutrition assistant on LINE × Garmin
