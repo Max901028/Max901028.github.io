@@ -2,71 +2,17 @@
 
 **Intern candidate · MBA, International Business, National Chengchi University (NCCU)**
 
-[Certificates](#certifications) · [Portfolio files](#portfolio-files) · [Tableau dashboard](https://public.tableau.com/app/profile/max.tai/viz/superstoreSalesDashboard_17975045429360/Dashboard3) · [Credly](https://www.credly.com/users/ti-sheng-tai)
+[Resume (PDF)](docs/Max_Tai_Resume.pdf) · [Certificates](#certifications) · [Portfolio files](#portfolio-files) · [Tableau dashboard](https://public.tableau.com/app/profile/max.tai/viz/superstoreSalesDashboard_17975045429360/Dashboard3) · [Credly](https://www.credly.com/users/ti-sheng-tai)
 
 ---
 
-## Summary
+## Resume
 
-Goal-driven graduate candidate in the Department of International Business, NCCU, speaking 5 languages, with academic fields in Business Analytics, Marketing, Advanced Economics and International Finance. IBM Certified Data Analyst, proficient in the data mining process. Experienced in project management and stakeholder relationships through large-scale event organization and competitions.
+[Download PDF](docs/Max_Tai_Resume.pdf)
 
----
-
-## Education
-
-| Degree | School | Period |
-|---|---|---|
-| MBA, Department of International Business | National Chengchi University (NCCU) | 2024.9 – present |
-| Bachelor of International Business | Soochow University (SCU) | 2020.9 – 2024.6 |
-
----
-
-## Experience
-
-### NCCU Music Festival 2025 (政大音樂節) — President of General Affairs & Finance
-*2024.6 – 2025.4* · [Festival post](https://www.instagram.com/p/DHC31bgTVsX/?img_index=1)
-
-1. Managed NTD 4 million in finances over 8 months, directing budgets for 6 committees via activity-based budgeting and Google Sheets, cutting costs by 10%.
-2. Priced tickets using a sales forecast and sensitivity analysis, achieving a 100% sell-out.
-3. Restructured key revenue streams and negotiated with sponsors and district officials, increasing profit by NTD 300K and securing a NTD 200K tax exemption.
-
-### Laurel Brand Marketing Project (桂冠品牌專案) — Team Leader
-*2025.9 – 2025.12* · [Marketing plan (PDF)](docs/laurel-nutrition-lab-plan.pdf)
-
-1. Directed a team of 5, applying NCCU's 4C marketing framework to conduct market analysis and user insights and formulate data-driven brand revitalization strategies.
-2. Visualized analytical findings with Canva and Tableau, driving stakeholder alignment and faster strategic decisions.
-
-### Data Mining Project, NTHU — Team Member
-*2025.9 – 2025.12* · [Notebook (PDF)](docs/data-mining-sentiment.pdf)
-
-1. Developed a feed-forward neural network (FNN) for sentiment analysis on Reddit data, reaching about 60% prediction accuracy and identifying user behavior patterns.
-2. Led the team's EDA and data preprocessing to improve anomaly detection, achieving a top-five national ranking in the E.Sun AI Open Challenge.
-
-### Model Business Competition, SCU — Team Leader
-*2022* · [Award](certs/award.jpg)
-
-1. Awarded Best Model Company (最佳企業楷模獎), directing a 3-person team of diverse backgrounds and assigning tasks by each member's skills.
-2. Surpassed all participating teams in revenue by identifying market opportunities and designing sales and marketing strategies.
-
-### Other notable experiences
-
-- **Teaching Assistant for Economics**, Pei-i Education Group (2024.3 – 2025.3): taught concepts from classical macroeconomics and the New Keynesian model to the Mundell-Fleming open-economy model.
-- **President of Finance**, Barehands Music Festival
-- **General Affairs**, Soochow University Rock Club
-
----
-
-## Skills
-
-**Data analytics:** IBM Professionally Certified Data Analyst — Python, SQL, R, Tableau, Power BI, Microsoft Office — for business insights, database management, data cleaning and dashboard visualization.
-
-**Machine learning:** linear, non-linear and logistic regression; Elastic Net; dual kernel SVM; decision trees (AdaBoost, XGBoost, Random Forest); neural networks (MLP, CNN, LSTM); unsupervised learning (PCA, KNN, DBSCAN).
-
-**Market research:** marketing surveys (design, distribution, analysis); strategic marketing for B2B and B2C markets (4C framework); consumer behavior studies.
-
-**Languages:** English (TOEIC 965/990; AST-2020 English top 10 nationally, 97/100), Japanese (JLPT N3), basic Spanish, Mandarin (native), Taiwanese.
-
-**Leadership:** elected executive staff of 3 clubs, including President of General Affairs at NCCU Music Festival 2025.
+[![Resume page 1](images/resume-1.png)](docs/Max_Tai_Resume.pdf)
+[![Resume page 2](images/resume-2.png)](docs/Max_Tai_Resume.pdf)
+[![Resume page 3](images/resume-3.png)](docs/Max_Tai_Resume.pdf)
 
 ---
 
